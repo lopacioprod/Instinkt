@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Freestyle · Generador</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Syne:wght@800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/generador.css">
+
+  <!-- Aplica el tema guardado antes de pintar para evitar parpadeos -->
+  <script>
+    try {
+      var t = localStorage.getItem("freestyle.tema");
+      if (t === "oscuro" || t === "claro") document.documentElement.dataset.tema = t;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+
+      <div class="topbar-izq">
+        <!-- Ajustes (izquierda) -->
+        <div class="ajustes">
+          <button class="ajustes-boton" id="ajustes-boton" type="button"
+                  aria-label="Ajustes" aria-expanded="false" aria-controls="menu-ajustes">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </button>
+
+          <div class="menu-ajustes" id="menu-ajustes" hidden>
+            <ul class="menu-caja">
+              <li>
+                <button class="menu-item" id="abrir-editor" type="button">
+                  <span>Modo editor</span>
+                  <span class="menu-flecha">✎</span>
+                </button>
+              </li>
+              <li>
+                <button class="menu-item" id="tema-toggle" type="button" role="switch" aria-checked="true">
+                  <span>Modo oscuro</span>
+                  <span class="interruptor"></span>
+                </button>
+              </li>
+              <li>
+                <label class="menu-item" for="archivos">
+                  <span>Cargar archivos .txt</span>
+                  <span class="menu-flecha">+</span>
+                </label>
+                <input type="file" id="archivos" accept=".txt" multiple hidden>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Perfil y redes -->
+        <div class="perfil" id="perfil">
+          <button class="perfil-boton" id="perfil-boton" type="button"
+                  aria-label="Redes sociales de @lopacio.prod" aria-haspopup="true"
+                  aria-expanded="false" aria-controls="menu-perfil">
+            <span class="perfil-usuario">@lopacio.prod</span>
+            <img class="perfil-foto" src="imagenes/perfil.jpg" alt="" width="36" height="36">
+          </button>
+          <div class="menu-perfil" id="menu-perfil" hidden>
+            <ul class="menu-caja">
+              <li><a href="https://www.youtube.com/@Lopacio/" target="_blank" rel="noopener noreferrer"><span>YouTube</span><span class="menu-flecha">↗</span></a></li>
+              <li><a href="https://www.instagram.com/lopacio.prod" target="_blank" rel="noopener noreferrer"><span>Instagram</span><span class="menu-flecha">↗</span></a></li>
+              <li><a href="https://www.tiktok.com/@lopacio.prod" target="_blank" rel="noopener noreferrer"><span>TikTok</span><span class="menu-flecha">↗</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marca (centro) -->
+      <div class="topbar-marca">
+        <span class="pulso-vivo"></span>
+        FREESTYLE
+      </div>
+
+      <!-- Selector de modos (derecha): se despliega al acercar el ratón -->
+      <nav class="modos" id="modos" aria-label="Modos">
+        <button class="modos-boton" id="modos-boton" type="button" aria-haspopup="true">
+          <span class="modos-etiqueta" id="modo-actual">Modo</span>
+          <span class="menu-flecha">▾</span>
+        </button>
+        <div class="menu-modos">
+          <ul class="menu-caja" id="lista-modos"></ul>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="escenario">
+    <section>
+      <div class="pantalla-caja" id="pantalla-caja">
+        <div class="zona-palabra" id="zona-palabra">
+          <h1 class="pantalla" id="pantalla" aria-live="polite"></h1>
+        </div>
+        <div class="zona-significado" id="zona-significado" hidden>
+          <p class="significado" id="significado" aria-live="polite"></p>
+        </div>
+      </div>
+      <button class="culto-toggle" id="culto" type="button" role="switch" aria-checked="false" hidden>
+        <span>Modo culto</span>
+        <span class="interruptor" aria-hidden="true"></span>
+      </button>
+      <button class="boton grande generar" id="generar" type="button"></button>
+      <p class="mono-info" id="estado"></p>
+    </section>
+  </main>
+
+  <!-- Modo editor: sobrescribe las listas .txt (se guardan en este navegador) -->
+  <div class="fondo-modal" id="editor" hidden>
+    <div class="editor" role="dialog" aria-modal="true" aria-labelledby="editor-titulo">
+      <div class="editor-cuerpo">
+        <span class="kicker">MODO EDITOR</span>
+        <h2 id="editor-titulo">Tus listas</h2>
+
+        <label class="etiqueta" for="editor-lista">Lista</label>
+        <select id="editor-lista"></select>
+
+        <label class="etiqueta" for="editor-texto">Contenido</label>
+        <p class="ayuda" id="editor-ayuda"></p>
+        <textarea id="editor-texto" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off"></textarea>
+
+        <p class="mono-info" id="editor-info"></p>
+        <p class="mono-info editor-estado" id="editor-estado" role="status"></p>
+        <p class="error" id="editor-error" role="alert"></p>
+      </div>
+
+      <div class="editor-acciones">
+        <button class="boton grande" id="editor-guardar" type="button">Guardar cambios</button>
+        <button class="boton secundario" id="editor-descargar" type="button">Descargar .txt</button>
+        <button class="boton secundario" id="editor-restaurar" type="button">Restaurar original</button>
+        <button class="boton secundario" id="editor-cerrar" type="button">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Orden importante: cada archivo usa el anterior -->
+  <script src="js/config.js"></script>
+  <script src="js/ejemplos.js"></script>
+  <script src="js/listas.js"></script>
+  <script src="js/interfaz.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
