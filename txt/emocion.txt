@@ -1,0 +1,18 @@
+# Una emoción por línea.
+rabia
+nostalgia
+euforia
+miedo
+orgullo
+celos
+calma
+ansiedad
+ternura
+ironía
+desprecio
+esperanza
+vergüenza
+rencor
+alivio
+asombro
+Sosiego

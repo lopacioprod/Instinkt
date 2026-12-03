@@ -1,0 +1,80 @@
+# Formato: palabra | significado   (una por línea)
+# Las líneas que empiezan por # se ignoran.
+efímero | Que dura muy poco tiempo.
+inefable | Que no se puede expresar con palabras.
+ubicuo | Que está presente en todas partes a la vez.
+sempiterno | Que durará siempre; eterno.
+acérrimo | Muy firme y tenaz en defender una idea o a una persona.
+perenne | Que dura siempre o muchísimo tiempo sin cambiar.
+vehemente | Que actúa o habla con mucha fuerza e impulso.
+tácito | Que no se dice con palabras, pero se entiende o se supone.
+ominoso | Que anuncia desgracia o resulta abominable.
+elocuente | Que se expresa con claridad, fuerza y capacidad de convencer.
+hegemonía | Dominio o superioridad de una persona o grupo sobre los demás.
+acritud | Aspereza o dureza en el trato o en el carácter.
+inexorable | Que no se puede evitar ni detener.
+mordaz | Que critica con ironía y dureza.
+estoico | Que mantiene la serenidad ante el dolor o la adversidad.
+paradigma | Modelo o ejemplo que se toma como referencia.
+catarsis | Liberación de emociones fuertes que deja una sensación de alivio.
+sibilino | Misterioso, con un sentido oculto y difícil de entender.
+lacónico | Que habla o escribe de forma breve y concisa.
+diáfano | Claro, limpio y transparente.
+inmutable | Que no cambia ni se altera.
+procaz | Atrevido y descarado, sobre todo al hablar.
+arquetipo | Modelo original o ejemplo perfecto de algo.
+fútil | De poca importancia o sin valor.
+vilipendiar | Tratar a alguien con desprecio o hablar mal de él.
+idiosincrasia | Forma de ser propia de una persona o de un grupo.
+jolgorio | Fiesta, diversión y alboroto alegre.
+dislate | Dicho o hecho disparatado, sin sentido.
+algarabía | Ruido producido por muchas personas hablando o gritando a la vez.
+bochorno | Sensación de vergüenza o incomodidad intensa.
+zarandaja | Cosa insignificante, absurda o de poco valor.
+paripé | Fingimiento o actuación para aparentar algo.
+desazón | Inquietud, disgusto o malestar interior.
+gaznápiro | Persona torpe, ingenua o poco espabilada.
+cháchara | Conversación abundante sobre asuntos poco importantes.
+pachorra | Tranquilidad excesiva o lentitud para actuar.
+retruécano | Juego de palabras que cambia el sentido de una expresión.
+zalamería | Muestra exagerada de cariño o adulación.
+vituperio | Insulto o crítica muy ofensiva.
+desfachatez | Atrevimiento descarado y sin vergüenza.
+bisoño | Persona inexperta o novata en una actividad.
+baladí | Algo de poca importancia o trascendencia.
+gazmoñería | Actitud de falsa modestia o moralidad exagerada.
+alborozo | Alegría intensa y manifestada con entusiasmo.
+pundonor | Sentimiento de dignidad y amor propio.
+desvarío | Idea o comportamiento alejado de la razón.
+fanfarria | Ostentación exagerada de grandeza o importancia.
+melindroso | Persona demasiado delicada o susceptible.
+barrabasada | Acción disparatada, imprudente o perjudicial.
+zascandil | Persona informal, inquieta y poco responsable.
+tremolina | Alboroto, confusión o agitación de gente.
+escarnio | Burla cruel y humillante hacia alguien.
+fatuidad | Presunción o vanidad excesiva.
+contubernio | Alianza secreta entre personas para conseguir algo.
+desparpajo | Facilidad y seguridad para hablar o actuar sin vergüenza.
+majadería | Dicho o acción tonta, absurda o inoportuna.
+estrambótico | Extraño, extravagante o fuera de lo común.
+perendengue | Adorno o detalle llamativo, generalmente innecesario.
+bochinche | Alboroto, escándalo o situación caótica.
+melancolía | Tristeza profunda y tranquila, a menudo sin causa clara.
+añagaza | Engaño o trampa utilizada para atraer a alguien.
+revoltijo | Mezcla desordenada de cosas diferentes.
+solaz | Descanso, entretenimiento o placer que alivia las preocupaciones.
+desidia | Falta de interés, esfuerzo o ganas de hacer algo.
+zahorí | Persona que parece descubrir cosas ocultas con facilidad.
+alfeñique | Persona débil o de apariencia frágil.
+recalcitrante | Que se mantiene obstinadamente en una actitud o idea.
+pizpireto | Persona vivaz, alegre y algo presumida.
+zarrapastroso | Desaliñado, sucio o vestido de forma descuidada.
+acerbo | Áspero, cruel o desagradable.
+escarnio | Burla humillante y despiadada.
+desasosiego | Inquietud o intranquilidad que impide estar en calma.
+pataleta | Enfado exagerado acompañado de protestas.
+jactancia | Orgullo exagerado al presumir de cualidades o logros.
+fruslería | Cosa insignificante o de escaso valor.
+deslenguado | Que habla sin prudencia y sin medir sus palabras.
+embeleco | Engaño, ilusión o artificio para confundir.
+mamarracho | Persona o cosa ridícula, extravagante o mal hecha.

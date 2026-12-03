@@ -1,0 +1,315 @@
+# Un objeto por línea.
+micrófono
+llave
+mochila
+zapatilla
+cámara
+moneda
+paraguas
+ventilador
+candado
+guitarra
+espejo roto
+reloj de pared
+cuchillo
+maleta
+corona
+teléfono
+cadena de oro
+vaso vacío
+brújula
+encendedor
+calculadora
+linterna
+martillo
+destornillador
+tijeras
+grapadora
+reloj de arena
+telescopio
+prismáticos
+máscara
+casco
+sombrero
+corbata
+cinturón
+guante
+calcetín
+bufanda
+gafas de sol
+anillo
+pulsera
+collar
+pendiente
+broche
+cartera
+monedero
+billete de lotería
+tarjeta de crédito
+pasaporte
+mapa
+periódico
+revista
+cuaderno
+agenda
+bolígrafo
+rotulador
+lápiz
+goma de borrar
+sacapuntas
+regla
+compás
+pincel
+lienzo
+paleta de pintura
+spray de pintura
+cubo
+escoba
+fregona
+recogedor
+aspiradora
+plancha
+secador de pelo
+cepillo de dientes
+peine
+espejo de bolsillo
+perfume
+desodorante
+jabón
+esponja
+toalla
+albornoz
+almohada
+colchón
+manta
+sábana
+despertador
+mesita de noche
+lámpara
+bombilla
+interruptor
+enchufe
+regleta
+cable USB
+cargador
+batería portátil
+auriculares
+altavoz
+mando a distancia
+teclado
+ratón de ordenador
+disco duro
+memoria USB
+tarjeta SIM
+impresora
+router
+videojuego
+mando de consola
+joystick
+dron
+trípode
+objetivo fotográfico
+cinta de vídeo
+disco de vinilo
+cassette
+CD
+pandereta
+armónica
+trompeta
+violín
+baquetas
+tambor
+metrónomo
+atril
+partitura
+pedal de guitarra
+pelota de tenis
+balón de fútbol
+raqueta
+monopatín
+patinete
+bicicleta
+casco de bicicleta
+rueda
+patines
+cuerda de saltar
+mancuerna
+pesa rusa
+esterilla
+silbato
+medalla
+trofeo
+dorsal deportivo
+guantes de boxeo
+bate de béisbol
+balón de baloncesto
+dado
+baraja de cartas
+ficha de dominó
+tablero de ajedrez
+peón
+marioneta
+oso de peluche
+figura de acción
+máscara de carnaval
+globo
+cometa
+trompo
+yoyó
+canica
+hula hoop
+rompecabezas
+cubo de Rubik
+caja de música
+jarrón
+maceta
+regadera
+florero
+vela
+candelabro
+cenicero
+abrebotellas
+sacacorchos
+tapón
+botella térmica
+termo
+taza
+plato
+cuenco
+sartén
+olla
+colador
+rallador
+batidora
+tostadora
+cafetera
+tetera
+exprimidor
+tabla de cortar
+rodillo de cocina
+delantal
+guante de horno
+salero
+pimentero
+reloj de cocina
+báscula
+caja fuerte
+buzón
+extintor
+señal de tráfico
+cono de carretera
+matrícula
+retrovisor
+volante
+llave inglesa
+alicate
+taladro
+cinta métrica
+nivel de burbuja
+candil
+cerradura
+timbre
+campana
+paracaídas
+jarabe morado
+papel de liar
+grinder
+boquilla
+mechero Clipper
+riñonera
+pasamontañas
+braga de cuello
+chándal
+balaclava
+gafas Oakley
+gorra fitted
+gorra New Era
+bandolera
+bolsa de deporte
+calcetines Nike
+TN
+Air Max
+Jordan
+zapatillas de fútbol sala
+cadena cubana
+diente de oro
+reloj Casio
+anillo XXL
+cruz de plata
+pendiente de aro
+cartera Gucci
+bolso de mano
+gafas envolventes
+guantes de cuero
+chaqueta bomber
+plumas
+chaleco reflectante
+camiseta de tirantes
+sudadera oversize
+pantalones cargo
+vaqueros rotos
+cinturón con hebilla
+pañuelo
+monedero de velcro
+llavero de moto
+moto trucada
+casco integral
+patinete eléctrico
+coche tuneado
+volante deportivo
+aleta de tiburón
+altavoz de coche
+subwoofer
+matrícula doblada
+mando de garaje
+walkie-talkie
+busca
+móvil prepago
+móvil de tapa
+tarjeta prepago
+cámara desechable
+cámara Polaroid
+cinta de cassette
+CD pirata
+pendrive
+mando de PlayStation
+mando de Xbox
+micrófono de estudio
+mesa de mezclas
+controladora DJ
+altavoz portátil
+auriculares inalámbricos
+cable auxiliar
+pulsera de festival
+entrada VIP
+ticket de discoteca
+sello de discoteca
+vaso de plástico
+botella de cristal
+lata de Monster
+lata de Red Bull
+papel de aluminio
+bolsa zip
+báscula de cocina
+bote de cristal
+tarro de mermelada
+caja de zapatos
+bolsa de supermercado
+carrito de la compra
+monedas sueltas
+billetes arrugados
+fajo de billetes
+datáfono
+máquina tragaperras
+ficha de casino
+dado trucado
+navaja multiusos
+candado de bicicleta
+cinta americana
+spray de pintura
+rotulador permanente
+pegatina
+parche bordado
+llavero de calavera
+mechero dorado
+reloj digital
